@@ -63,6 +63,11 @@ A curated list of tools and information relating to [Standard Notes](https://sta
 - [Moss](https://github.com/TheMany172/SN-Moss-Theme) - Mossy green with orange accents.
 - [Callisto](https://github.com/lissy93/callisto-theme-standard-notes) - Dusty navy and teal palette.
 - [Cobalt](https://github.com/PASSK3YS/cobalt) - Blue-inspired theme.
+- [Lights Out](https://github.com/PASSK3YS/lights-out) - Dark theme (also in the official plugins CDN).
+- [Coffee](https://github.com/PASSK3YS/coffee) - Coffee-inspired theme.
+- [Standard Blue](https://github.com/PASSK3YS/standard-blue) - Light blue theme.
+- [Standard Blue Dark](https://github.com/PASSK3YS/standard-blue-dark) - Dark variant of Standard Blue.
+- [Dark Mint](https://github.com/PASSK3YS/dark-mint-theme) - Dark mint theme.
 - [Catppuccin](https://github.com/JoeC-Dev/SN_Catppuccin) - Catppuccin flavors: [Mocha](https://github.com/JoeC-Dev/SN_Catppuccin/tree/mocha), [Latte](https://github.com/JoeC-Dev/SN_Catppuccin/tree/latte), [Frappe](https://github.com/JoeC-Dev/SN_Catppuccin/tree/frappe), [Macchiato](https://github.com/JoeC-Dev/SN_Catppuccin/tree/macchiato).
 - [Cypherpunk](https://github.com/nickstruglia/standard-notes-cypherpunk) - Green-phosphor dark theme with monospace type.
 
@@ -79,7 +84,7 @@ Compare selected editors in the [editor comparison](https://github.com/dataprole
 - [Append Editor](https://github.com/theodorechu/append-editor) - Append-focused Markdown editor with Textarea, CodeMirror, Outline RME, and Monaco modes.
 - [Rich Markdown Editor](https://github.com/arturolinares/sn-rme) - Outline-based editor with tables, embeds, and highlights.
 - [TUI Markdown Editor](https://github.com/MortalHappiness/sn-tui.editor) **[Archived]** - Markdown editor built on Toast UI Editor.
-- [Scratch](https://dylanonelson.github.io/sn-scratch-editor/) **[May be unavailable]** - Rich text notes with lists, checkboxes, and hotkeys.
+- [Scratch](https://github.com/dylanonelson/sn-scratch-editor) - Rich text notes with lists, checkboxes, and hotkeys.
 - [Quill](https://github.com/nienow/sn-quill) - Rich text editor based on Quill.
 - [Cosmos](https://github.com/nienow/cosmos) - Split a note into multiple areas, each with its own editor.
 
