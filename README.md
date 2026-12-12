@@ -63,7 +63,7 @@ A curated list of tools and information relating to [Standard Notes](https://sta
 - [Moss](https://github.com/TheMany172/SN-Moss-Theme) - Mossy green with orange accents.
 - [Callisto](https://github.com/lissy93/callisto-theme-standard-notes) - Dusty navy and teal palette.
 - [Cobalt](https://github.com/PASSK3YS/cobalt) - Blue-inspired theme.
-- [Catppuccin](https://github.com/JoeC-Dev/SN-catppuccin-mocha) - Catppuccin flavors: [Mocha](https://github.com/JoeC-Dev/SN-catppuccin-mocha), [Latte](https://github.com/JoeC-Dev/SN-catppuccin-latte), [Frappe](https://github.com/JoeC-Dev/SN-catppuccin-frappe), [Macchiato](https://github.com/JoeC-Dev/SN-catppuccin-macchiato).
+- [Catppuccin](https://github.com/JoeC-Dev/SN_Catppuccin) - Catppuccin flavors: [Mocha](https://github.com/JoeC-Dev/SN_Catppuccin/tree/mocha), [Latte](https://github.com/JoeC-Dev/SN_Catppuccin/tree/latte), [Frappe](https://github.com/JoeC-Dev/SN_Catppuccin/tree/frappe), [Macchiato](https://github.com/JoeC-Dev/SN_Catppuccin/tree/macchiato).
 - [Cypherpunk](https://github.com/nickstruglia/standard-notes-cypherpunk) - Green-phosphor dark theme with monospace type.
 
 ### Editors
