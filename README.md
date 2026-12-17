@@ -139,6 +139,7 @@ Compare selected editors in the [editor comparison](https://github.com/dataprole
 
 - [Offline Decrypt](https://github.com/standardnotes/decrypt) - Single-file HTML page to decrypt Standard Notes backups offline in any browser.
 - [Day One Importer](https://github.com/ArneTR/standardnotes_day_one_importer) - Import Day One JSON exports.
+- [Notesnook to Standard Notes](https://github.com/danielnetop/notesnook-to-standardnotes) - Convert Notesnook decrypted backups into Standard Notes import files.
 - [Google Keep Converter](https://github.com/vantezzen/Google-Keep-to-Standardnotes-Converter) **[Archived]** - Convert Google Keep Takeout archives.
 - [Official Google Keep Import](https://standardnotes.com/help/35/how-can-i-import-my-notes-from-google-keep) - Official Keep → Standard Notes conversion help.
 - [simplenote2standardnote](https://github.com/edas/simplenote2standardnote) **[Archived]** - Port Simplenote backups with dates and tags.
