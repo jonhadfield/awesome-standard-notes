@@ -27,6 +27,8 @@ A curated list of tools and information relating to [Standard Notes](https://sta
 - [Self-Hosting Standard Notes](https://standardnotes.com/help/47/can-i-self-host-standard-notes) - Official self-hosting guide.
 - [Introduction to Plugins](https://standardnotes.com/help/plugins/intro) - Official plugin development overview.
 - [Building a Theme Plugin](https://standardnotes.com/help/plugins/themes) - Official guide to creating themes.
+- [Running a Plugin Locally](https://standardnotes.com/help/plugins/local-setup) - Official local development setup for plugins.
+- [Publishing Your Plugin](https://standardnotes.com/help/plugins/publishing) - Official guide to packaging and publishing plugins.
 - [Self-Hosting on ARM / Raspberry Pi](https://github.com/antonheitz/standard-notes-arm) - Run Standard Notes on ARM hardware.
 - [Self-Hosting Extensions with Docker Compose](https://return2.net/dockerize-standard-notes-extensions/) - Host community extensions with Docker.
 - [Install Standard Notes (AppImage) on Linux](https://www.tekbyte.net/integrating-standard-notes-into-linux/) - Integrate the AppImage desktop client on Linux.
@@ -149,6 +151,7 @@ Compare selected editors in the [editor comparison](https://github.com/dataprole
 
 ## Libraries
 
+- [sn-extension-api](https://github.com/nienow/sn-extension-api) - TypeScript/JavaScript helper API for writing Standard Notes editor extensions.
 - [gosn-v2](https://github.com/jonhadfield/gosn-v2) - Go client library for Standard Notes.
 - [Standard File Client Library](https://pkg.go.dev/github.com/mdouchement/standardfile/pkg/libsf) - Go client library for the Standard File protocol.
 
