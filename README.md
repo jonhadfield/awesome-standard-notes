@@ -31,6 +31,7 @@ A curated list of tools and information relating to [Standard Notes](https://sta
 - [Building a Theme Plugin](https://standardnotes.com/help/plugins/themes) - Official guide to creating themes.
 - [Running a Plugin Locally](https://standardnotes.com/help/plugins/local-setup) - Official local development setup for plugins.
 - [Publishing Your Plugin](https://standardnotes.com/help/plugins/publishing) - Official guide to packaging and publishing plugins.
+- [Creating a Blog with Listed](https://standardnotes.com/help/60/creating-a-blog-from-your-notes-with-listed-and-standard-notes) - Official guide to publishing notes with Listed.
 - [Self-Hosting on ARM / Raspberry Pi](https://github.com/antonheitz/standard-notes-arm) - Run Standard Notes on ARM hardware.
 - [Self-Hosting Extensions with Docker Compose](https://return2.net/dockerize-standard-notes-extensions/) - Host community extensions with Docker.
 - [Install Standard Notes (AppImage) on Linux](https://www.tekbyte.net/integrating-standard-notes-into-linux/) - Integrate the AppImage desktop client on Linux.
