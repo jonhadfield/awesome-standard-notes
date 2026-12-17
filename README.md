@@ -24,7 +24,9 @@ A curated list of tools and information relating to [Standard Notes](https://sta
 ## Guides
 
 - [Standard Notes Help](https://standardnotes.com/help) - Official help center.
-- [Self-Hosting Standard Notes](https://standardnotes.com/help/47/can-i-self-host-standard-notes) - Official self-hosting guide.
+- [Getting Started with Self-Hosting](https://standardnotes.com/help/self-hosting/getting-started) - Official self-hosting overview and docs hub.
+- [Self-Hosting with Docker](https://standardnotes.com/help/self-hosting/docker) - Official Docker-based self-hosting guide.
+- [Self-Hosting on Synology NAS](https://standardnotes.com/help/self-hosting/synology-nas) - Official Synology NAS self-hosting guide.
 - [Introduction to Plugins](https://standardnotes.com/help/plugins/intro) - Official plugin development overview.
 - [Building a Theme Plugin](https://standardnotes.com/help/plugins/themes) - Official guide to creating themes.
 - [Running a Plugin Locally](https://standardnotes.com/help/plugins/local-setup) - Official local development setup for plugins.
@@ -163,6 +165,7 @@ Compare selected editors in the [editor comparison](https://github.com/dataprole
 ## Clients
 
 - [Official App](https://github.com/standardnotes/app) - Official web, desktop, and mobile clients.
+- [AlephNote](https://github.com/Mikescher/AlephNote) - Lightweight multi-backend desktop notes client with Standard Notes sync.
 - [Iridium](https://codeberg.org/baarkerlounger/Iridium) - Local-first Rust/GTK client (Codeberg fork; original GitHub repo is archived).
 - [Flatpak](https://flathub.org/en/apps/org.standardnotes.standardnotes) - Unofficial Flatpak package.
 
