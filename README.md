@@ -132,6 +132,7 @@ Compare selected editors in the [editor comparison](https://github.com/dataprole
 
 ### Importers, Exporters, and Converters
 
+- [Offline Decrypt](https://github.com/standardnotes/decrypt) - Single-file HTML page to decrypt Standard Notes backups offline in any browser.
 - [Day One Importer](https://github.com/ArneTR/standardnotes_day_one_importer) - Import Day One JSON exports.
 - [Google Keep Converter](https://github.com/vantezzen/Google-Keep-to-Standardnotes-Converter) **[Archived]** - Convert Google Keep Takeout archives.
 - [Official Google Keep Import](https://standardnotes.com/help/35/how-can-i-import-my-notes-from-google-keep) - Official Keep → Standard Notes conversion help.
@@ -174,5 +175,6 @@ Projects may include a maintenance label:
 ## Related
 
 - [standardnotes.com](https://standardnotes.com/) — Product site and apps.
+- [Paprika](https://github.com/PeterCxy/paprika) — Cloudflare Workers blog that publishes from Standard Notes (Listed alternative; GitHub is a mirror).
 - [Protocol versions](VERSIONS.md) — Client/protocol compatibility notes.
 - [Discord](https://discord.gg/9VNW3kK554) — Community chat.
